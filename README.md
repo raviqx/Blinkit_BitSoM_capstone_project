@@ -1,1 +1,1 @@
-# blinkit-delivery-sla-diagnostic
+# Blinkit_BitSoM_capstone_project
